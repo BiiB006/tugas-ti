@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Pencarian Profil Github </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="kotak">
+        <h1> Cari Profil Github </h1>
+
+        <!-- From : Tempat pengguna menegtik username -->
+         <form id="form-cari">
+            <input type="text" id="input-username" placeholder="Contoh: octocat" aria-label="Username Github">
+            <button type="submit" id="tombol-cari"> Cari </button>
+         </form>
+
+
+        <!-- Kondisi 1: Loading (tampil saat data sedang diambil) -->
+         <p id="loading" class="sembunyi"> Memuat data... </p>
+        
+        <!-- Kondisi 2: Berhasil (berhasil tampil bila data ditemukan) -->
+         <section id="hasil" class="sembunyi">
+
+            <img id="avatar" src="data:image/gif;based64,R01GOD1hQABAAAAACw=" alt="Foto profil pengguna Github" width="120" height="120">
+            <h2 id="nama"></h2>
+            <p id="bio"></p>
+            <p>Repositori publik: <strong id="jumlah-repo"></strong></p>
+            <a id="link-profil" href="https://github.com" target="_blank" rel="noopener">Lihat profil di Github</a>
+         </section>
+
+        <!-- Kondisi 3: Error (eror tampil bila user tidak ditemukan atau ada masalah) -->
+         <p id="pesan-error" class="sembunyi"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
